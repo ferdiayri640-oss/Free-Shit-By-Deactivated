@@ -1,0 +1,3 @@
+{"phase": "parse", "message": "input parser errors: error: unterminated long string @ 28934:50017; error: expected ) @ 50017:50017; error: expected end @ 50017:50017"}
+{"phase": "parse", "message": "input parser errors: error: expected assignment or function call @ 6:7; error: expected expression @ 6:7; error: expected assignment or function call @ 7:8"}
+{"phase": "parse", "message": "input parser errors: error: expected local name @ 7522:7527"}
