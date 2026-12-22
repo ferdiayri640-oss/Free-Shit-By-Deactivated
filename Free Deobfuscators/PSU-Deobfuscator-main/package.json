@@ -1,0 +1,13 @@
+{
+  "name": "psu-deobfuscator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Static Devirtualizer for PSU 4.0/4.5",
+  "main": "src/cli.js",
+  "scripts": {
+    "deobf": "node src/cli.js"
+  },
+  "dependencies": {
+    "luaparse": "^0.3.1"
+  }
+}
